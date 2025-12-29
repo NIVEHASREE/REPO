@@ -1,2 +1,2 @@
-"content from master"
+"content from master "
 "content from a" 
